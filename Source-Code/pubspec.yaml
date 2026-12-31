@@ -1,5 +1,5 @@
-name: rainwater_calculator
-description: "A new Flutter project."
+name: monsoon_ready
+description: "Monsoon Ready - weather, flood awareness, and rainwater planning."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -30,6 +30,8 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  geolocator: ^14.2.0
+  http: ^1.7.0
   material_ui: ^1.14.0
   shared_preferences: ^2.5.3
 
