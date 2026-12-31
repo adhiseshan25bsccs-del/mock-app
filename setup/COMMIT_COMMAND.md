@@ -1,17 +1,9 @@
-<<<<<<< HEAD
-Use the `commit-progression-changelog-builder` skill (`.agents/skills/commit-progression-changelog-builder/SKILL.md`) for this commit.
+Use the repository commit-progression workflow for one approved implementation commit.
 
-Follow it exactly:
-
-1. Ask me for the commit message and wait for my reply.
-2. Commit the files that are already staged (do not stage files on your own).
-3. Prepend the progression entry, including a 2-3 line Progression Summary and a 2-3 line Keylogger Report, to `CHANGELOG.md`.
-4. Commit `CHANGELOG.md` separately as `docs(changelog): record progression for <hash>`.
-5. Push both commits to `origin`.
-=======
-Follow the single repository commit skill in `.github/skills/commit/SKILL.md` exactly.
-Perform its read-only audit first, present the complete report, and ask exactly
-“Commit these files?”. Do not modify, stage, commit, or push anything without the user's
-explicit affirmative confirmation. After confirmation, preserve the existing staged-change,
-separate changelog commit, and push workflow described in the skill.
->>>>>>> c3486bc ( add)
+1. Perform a read-only audit of the repository and Git state.
+2. List the exact files to be included.
+3. Do not modify, stage, commit, or push without explicit approval.
+4. When approved, stage only the approved files and create the requested primary commit.
+5. Do not create follow-on commits or push to `origin` unless explicitly requested.
+6. Report the commit number and title, implemented features, changed files, test results,
+   commit hash, and remaining issues.
